@@ -7,12 +7,18 @@ You've come to the right place.
 1. Lists with three items are wonderful.
 
 I'm a technical writer and documentarian.
-Sometimes that means overhauling a single doc or sometimes several, and other times it means reimagining how people experience or interact with documentation.
+An information architect, content architect, knowledge engineer, context engineer...
 
-On GitHub, it's mostly tech docs.
+I help people broaden their ideas about what counts as documentation, where it can exist in their already-busy process, and how it can save them time.
+
+I help people reimagine how they and their users experience or interact with documentation.
+Sometimes that means overhauling a doc or several, sometimes it means writing code examples that carry a user journey, and sometimes it means influencing a product change.
+
+Here, on GitHub, it's mostly tech docs.
 As a consultant, well, it depends.
 
 Small non-profit organizations have different resources than their tech counterparts.
+
 The human needs remain similar at their core.
 
 That's where I sit and that's what I help solve: how do we understand something and how can we help others understand it too.
@@ -26,9 +32,8 @@ The rest is just commentary.
 <https://github.com/EdwardAngert/docs-agent-plugin>
 
 A Claude Code plugin that unblocks knowledge transfer for subject matter experts and accelerates the parts of technical writing that can be safely handed to our ~future computer overlords~ LLM companions.
-It lets people and AI each do what they're best at.
 
-Still pre-1.0 (currently 0.9.15).
+It helps people and AI each do what they're best at.
 
 ### edwardangert.com
 
